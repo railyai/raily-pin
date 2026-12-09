@@ -199,7 +199,7 @@ did.
 
 Tell the person, in their language:
 
-1. Install the **Raily Device** app for iPhone (a TestFlight beta:
+1. Install the **Raily Devices** app for iPhone (a TestFlight beta:
    [raily.si/air-app](https://raily.si/air-app)), open it and sign in.
 2. Keep the pin next to the phone and press its **RESET** button **once**
    (the small button next to the USB-C port on the XIAO, or RESET on the
@@ -243,7 +243,7 @@ download sources or elevated rights. Then:
    (`https://github.com/railyai/raily-pin/discussions/new?category=flashing-help…`).
    They read it, change what they want, and post it themselves.
 4. If support needs the pin ID, the person sends it through **Help** in the
-   Raily Device app, never in the public post.
+   Raily Devices app, never in the public post.
 
 The by-hand path, without an agent, is in
 [`docs/manual-flash.md`](https://github.com/railyai/raily-pin/blob/v0.4.5/docs/manual-flash.md).

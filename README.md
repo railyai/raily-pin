@@ -55,7 +55,7 @@ does not identify itself as a XIAO nRF52840 over USB.
    tool into a private folder (no administrator password), downloads the
    firmware only from `download.railyai.com`, checks its SHA-256 checksum,
    and refuses any board other than the XIAO nRF52840.
-4. When it is done, open the **Raily Device** app on your iPhone
+4. When it is done, open the **Raily Devices** app on your iPhone
    ([raily.si/air-app](https://raily.si/air-app)) and sign in. Press the
    pin's **RESET** button once: for the next 3 minutes you can add it. Tap
    **Add this device** on Nearby, then tap **Pair** and confirm on the
@@ -79,7 +79,7 @@ Prefer to do it by hand? Follow [`docs/manual-flash.md`](docs/manual-flash.md).
   post it yourself.
 - **Firmware bugs:** [Issues](https://github.com/railyai/raily-pin/issues).
 - **Anything about your account or a specific pin:** use *Help* in the
-  Raily Device app. Do not post your pin's ID (`rp1-…`) publicly.
+  Raily Devices app. Do not post your pin's ID (`rp1-…`) publicly.
 - **Security problems:** see [`SECURITY.md`](SECURITY.md). Please do not
   open a public issue.
 

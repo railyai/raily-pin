@@ -1,6 +1,6 @@
 ---
 name: raily-pin-flash
-description: Flash a Raily Pin (Seeed XIAO nRF52840 / nRF52840 Sense) over USB with the Raily Pin firmware and the OTAFIX bootloader, verify it, and hand the person over to the Raily Device app. Use when someone asks to flash, set up, update or recover a Raily Pin ("прошей мой Raily Pin", "flash my Raily Pin", "set up my pin"), or pastes https://devices.raily.si/flash.md (or the older https://devices.railyai.com/flash.md, which serves the same file).
+description: Flash a Raily Pin (Seeed XIAO nRF52840 / nRF52840 Sense) over USB with the Raily Pin firmware and the OTAFIX bootloader, verify it, and hand the person over to the Raily Devices app. Use when someone asks to flash, set up, update or recover a Raily Pin ("прошей мой Raily Pin", "flash my Raily Pin", "set up my pin"), or pastes https://devices.raily.si/flash.md (or the older https://devices.railyai.com/flash.md, which serves the same file).
 ---
 
 # Flash a Raily Pin

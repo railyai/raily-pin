@@ -67,7 +67,7 @@ or an error. Check the result in the next step: the app finds the pin.
 
 ## 5. Bind the pin
 
-1. Install the **Raily Device** app for iPhone (a TestFlight beta:
+1. Install the **Raily Devices** app for iPhone (a TestFlight beta:
    [raily.si/air-app](https://raily.si/air-app)), open it and sign in.
 2. Keep the pin next to the phone and press its **RESET** button **once**
    (the small button next to the USB-C port on the XIAO, or RESET on the
@@ -91,4 +91,4 @@ to unplug. Ask in
 [GitHub Discussions](https://github.com/railyai/raily-pin/discussions)
 with your board, the first line of `INFO_UF2.TXT`, your computer's
 operating system and what you saw. Do not post your pin's ID (`rp1-…`);
-if support needs it, send it through Help in the Raily Device app.
+if support needs it, send it through Help in the Raily Devices app.
