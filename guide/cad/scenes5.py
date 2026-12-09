@@ -146,7 +146,7 @@ if 'phone' in which:
     # signal waves between them
     c = to2((22.0, 10.0, 58.0), A)
     ov = ''.join(f'<path d="M{c[0] - r * 0.8:.2f},{c[1] - r * 0.6:.2f} A{r:.2f},{r:.2f} 0 0,1 {c[0] + r * 0.8:.2f},{c[1] - r * 0.6:.2f}" fill="none" stroke="#9a9aa0" stroke-width="{0.9 if i % 2 else 1.3}" stroke-linecap="round" transform="rotate(20 {c[0]:.2f} {c[1]:.2f})"/>' for i, r in enumerate((4, 7, 10, 13)))
-    render('app-phone', grp, A, 'The Raily Device app on an iPhone next to the keyring', ov, (6, 6, 6, 6))
+    render('app-phone', grp, A, 'The Raily Devices app on an iPhone next to the keyring', ov, (6, 6, 6, 6))
 if 'phone-only' in which:
     A = (-0.9, 1.5, 1)
     PW, PL_, PT_ = 71.5, 147.0, 7.8
@@ -157,4 +157,4 @@ if 'phone-only' in which:
     side = [cq.Workplane().box(9, 1.2, 1.0).translate((-PL_ / 2 + 38, 4.2, -PW / 2 - 0.3)), cq.Workplane().box(14, 1.2, 1.0).translate((-PL_ / 2 + 38, 4.2, PW / 2 + 0.3))]
     c = to2((10.0, 10.0, 48.0), A)
     ov = ''.join(f'<path d="M{c[0] - r * 0.8:.2f},{c[1] - r * 0.6:.2f} A{r:.2f},{r:.2f} 0 0,1 {c[0] + r * 0.8:.2f},{c[1] - r * 0.6:.2f}" fill="none" stroke="#9a9aa0" stroke-width="{0.9 if i % 2 else 1.3}" stroke-linecap="round" transform="rotate(20 {c[0]:.2f} {c[1]:.2f})"/>' for i, r in enumerate((4, 7, 10, 13)))
-    render('app-phone-only', [('phone', [ph, ring] + side)], A, 'The Raily Device app on an iPhone', ov, (6, 6, 20, 6))
+    render('app-phone-only', [('phone', [ph, ring] + side)], A, 'The Raily Devices app on an iPhone', ov, (6, 6, 20, 6))
